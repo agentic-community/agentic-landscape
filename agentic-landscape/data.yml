@@ -410,6 +410,12 @@ categories:
             extra:
               summary_tags: Open Source
             logo: jupyterenterprise.png
+          - name: SandBase Harness
+            homepage_url: https://github.com/sandbaseai/sandbase-harness
+            repo_url: https://github.com/sandbaseai/sandbase-harness
+            extra:
+              summary_tags: Open Source
+            logo: sandbase-harness.svg
       - name: IAM
         items:
           - name: Cedar

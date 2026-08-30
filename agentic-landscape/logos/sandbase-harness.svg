@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="SandBase Harness">
+  <rect width="256" height="256" rx="48" fill="#102a43"/>
+  <path d="M61 77c0-12 10-22 22-22h90c12 0 22 10 22 22s-10 22-22 22H105c-12 0-22 10-22 22s10 22 22 22h68c12 0 22 10 22 22s-10 22-22 22H83c-12 0-22-10-22-22" fill="none" stroke="#63d5c8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="61" cy="77" r="11" fill="#f6c453"/>
+  <circle cx="195" cy="179" r="11" fill="#f6c453"/>
+</svg>
